@@ -60,6 +60,15 @@ Organise the collected data into a consistent dataset structure.
 Check the quality and completeness of the collected data.
 Work towards the dataset requirements specified by the project mentor.
 
+objective 8: camera-based object selection
+
+Use the robot camera system to observe objects in the simulated environment.
+Identify objects based on visual properties such as colour and shape.
+Distinguish the correct object from distractor objects.
+Select the object that matches the target mould.
+Ensure that distractor objects are ignored during the selection process.
+Record the visual information used during object selection.
+
 3. expected outcomes
 
 A functioning MuJoCo simulation of the Panda robot.
